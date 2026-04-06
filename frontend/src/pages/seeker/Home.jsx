@@ -107,8 +107,8 @@ export default function Home() {
           <motion.h1 initial={{ opacity: 0, y: 16 }} animate={{ opacity: 1, y: 0 }} transition={{ delay: 0.05 }}
             className="text-4xl md:text-6xl font-black tracking-tight leading-tight mb-5 text-heading"
           >
-            Find a job you'll{' '}
-            <span className="gradient-text">actually love</span>
+            Accelerate your{' '}
+            <span className="gradient-text">career growth</span>
           </motion.h1>
 
           <motion.p initial={{ opacity: 0, y: 16 }} animate={{ opacity: 1, y: 0 }} transition={{ delay: 0.1 }}
